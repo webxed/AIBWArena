@@ -1,0 +1,22 @@
+{
+  "show_dir": "C:\\AIBWArenaShow",
+  "host_game": "C:\\AIBWArenaShow\\host\\game",
+  "join_game": "C:\\AIBWArenaShow\\join\\game",
+  "map_pool": "C:\\AIBWArenaShow\\maps-pool",
+  "host_account": ["host_account", "host_password"],
+  "join_account": ["join_account", "join_password"],
+  "gateway": "your.pvpgn.host",
+  "game_name": "AIBWArena",
+  "game_type": "Top vs Bottom",
+  "game_speed": "Fastest",
+  "names_file": "C:\\AIBWArena\\tools\\show\\game_names.txt",
+  "wait_seconds": 30,
+  "max_match_seconds": 300,
+  "speed_override_ms": 16,
+  "until": "",
+  "strata_url": "http://127.0.0.1:8090/v1/models",
+  "strata_python": "",
+  "strata_start": "",
+  "pvpgn_restart_cmd": "",
+  "tools_dir": "C:\\AIBWArena\\tools"
+}
