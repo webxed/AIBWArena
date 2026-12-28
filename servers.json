@@ -1,0 +1,6 @@
+{
+  "title": "AIBWArena",
+  "gateway": "185.255.132.239:6112",
+  "gateway_lan": "185.255.132.239:6112",
+  "hint": "PvPGN VPS с 24.12.2026: 185.255.132.239:6112 (TCP+UDP 6112; аккаунты в MariaDB, регистрация в клиенте New Account). Отдельного LAN-шлюза больше нет — gateway_lan равен gateway для совместимости. tools/set-bnet-gateway.ps1 берёт gateway отсюда (или с raw GitHub) и пишет HKCU\\Software\\Battle.net\\Configuration\\Battle.net Gateways (только хост, порт всегда 6112)."
+}

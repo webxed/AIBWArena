@@ -1,0 +1,13 @@
+[package]
+name = "arena-win"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Windows-хелпер: окна игры, фокус, клики (вызывается ядром и из WSL)"
+
+[[bin]]
+name = "arena-win"
+path = "src/main.rs"
+
+[dependencies]

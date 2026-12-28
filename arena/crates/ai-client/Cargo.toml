@@ -1,0 +1,13 @@
+[package]
+name = "ai-client"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Эталонный клиент моста: играет простую стратегию через TCP"
+
+[[bin]]
+name = "ai-client"
+path = "src/main.rs"
+
+[dependencies]
