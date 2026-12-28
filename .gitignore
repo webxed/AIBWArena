@@ -1,0 +1,88 @@
+# Секреты и локальные данные
+.env
+.env.*
+*.secret
+secrets/
+*.key
+*.pem
+
+# Игра, карты, повторы, внешние инструменты — не распространяем
+game/
+include/
+bwapi-data/
+Maps/
+Chaoslauncher/
+tools/bwheadless/
+tools/Chaoslauncher/
+*.mpq
+*.snp
+*.smk
+*.scm
+*.scx
+*.rep
+
+# Результаты, отчёты, статистика, логи, снимки
+logs/
+matches/
+shots/
+series/
+results/
+replays/
+reports/
+*.log
+*.md.tmp
+
+# Сборка
+/build/
+target/
+arena/target/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.lib
+*.exp
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mkv
+*.ts
+*.flv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / ОС
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Локальные рабочие заметки (не публикуются)
+/STATE.md
+/HANDOFF-*.md
+/docs/STATE.md
+/docs/HANDOFF-*.md
+/docs/AUDIT*.md
+/docs/STATE-BW.md
+/docs/PLAN-BW.md
+/docs/FFA-STATS.md
+/docs/ACCEPTANCE.md
+/BWAPILIB/
+Release/
+Debug/
+
+# Поставляемый патченный bwheadless (CC0; исходники рядом в vendor/bwheadless)
+!/vendor/bwheadless/bwheadless.exe
+/bot_characters_custom.json

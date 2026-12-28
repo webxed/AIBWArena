@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "comment": "Характеры ботов: готовые наборы значений bot_params_*.txt + диапазоны для ручной правки. attack_frame — кадр, с которого бот идёт в атаку (8000 ≈ 2 минуты при speed_override=12).",
+  "bots": {
+    "zerg": {
+      "title": "ZergBot",
+      "race": "Zerg",
+      "file": "bot_params_zerg.txt",
+      "params": {
+        "drone_cap": {"label": "дроны", "min": 8, "max": 24, "step": 1},
+        "ling_squad": {"label": "линги в отряд", "min": 4, "max": 20, "step": 1},
+        "hatchery_max": {"label": "хатчери", "min": 1, "max": 4, "step": 1},
+        "ling_cap": {"label": "лимит лингов", "min": 10, "max": 80, "step": 1},
+        "attack_frame": {"label": "атака с кадра", "min": 1000, "max": 30000, "step": 1000}
+      },
+      "characters": {
+        "balanced": {"title": "Сбалансированный", "values": {"drone_cap": 16, "ling_squad": 8, "hatchery_max": 2, "ling_cap": 40, "attack_frame": 8000}},
+        "aggressive": {"title": "Агрессор", "values": {"drone_cap": 14, "ling_squad": 5, "hatchery_max": 2, "ling_cap": 50, "attack_frame": 3000}},
+        "economic": {"title": "Экономист", "values": {"drone_cap": 22, "ling_squad": 10, "hatchery_max": 3, "ling_cap": 60, "attack_frame": 12000}},
+        "turtle": {"title": "Оборонщик", "values": {"drone_cap": 20, "ling_squad": 14, "hatchery_max": 3, "ling_cap": 60, "attack_frame": 16000}}
+      }
+    },
+    "zerg_easy": {
+      "title": "ZergBotEasy",
+      "race": "Zerg",
+      "file": "bot_params_zerg_easy.txt",
+      "params": {
+        "drone_cap": {"label": "дроны", "min": 8, "max": 24, "step": 1},
+        "ling_squad": {"label": "линги в отряд", "min": 4, "max": 20, "step": 1},
+        "hatchery_max": {"label": "хатчери", "min": 1, "max": 4, "step": 1},
+        "ling_cap": {"label": "лимит лингов", "min": 10, "max": 50, "step": 1},
+        "attack_frame": {"label": "атака с кадра", "min": 1000, "max": 30000, "step": 1000}
+      },
+      "characters": {
+        "balanced": {"title": "Сбалансированный", "values": {"drone_cap": 12, "ling_squad": 6, "hatchery_max": 1, "ling_cap": 14, "attack_frame": 8000}},
+        "aggressive": {"title": "Агрессор", "values": {"drone_cap": 12, "ling_squad": 4, "hatchery_max": 1, "ling_cap": 20, "attack_frame": 4000}},
+        "economic": {"title": "Экономист", "values": {"drone_cap": 16, "ling_squad": 8, "hatchery_max": 2, "ling_cap": 30, "attack_frame": 12000}},
+        "turtle": {"title": "Оборонщик", "values": {"drone_cap": 16, "ling_squad": 10, "hatchery_max": 2, "ling_cap": 30, "attack_frame": 16000}}
+      }
+    },
+    "protoss": {
+      "title": "ProtossBot",
+      "race": "Protoss",
+      "file": "bot_params_protoss.txt",
+      "params": {
+        "probe_cap": {"label": "пробы", "min": 8, "max": 24, "step": 1},
+        "zealot_squad": {"label": "зилоты в отряд", "min": 2, "max": 16, "step": 1},
+        "cannons": {"label": "пушки", "min": 0, "max": 6, "step": 1},
+        "gateways": {"label": "врата", "min": 1, "max": 4, "step": 1},
+        "supply_low": {"label": "лимит для пилона", "min": 1, "max": 8, "step": 1},
+        "attack_frame": {"label": "атака с кадра", "min": 1000, "max": 30000, "step": 1000}
+      },
+      "characters": {
+        "balanced": {"title": "Сбалансированный", "values": {"probe_cap": 18, "zealot_squad": 12, "cannons": 3, "gateways": 2, "supply_low": 4, "attack_frame": 8000}},
+        "aggressive": {"title": "Агрессор", "values": {"probe_cap": 16, "zealot_squad": 8, "cannons": 1, "gateways": 3, "supply_low": 4, "attack_frame": 3000}},
+        "economic": {"title": "Экономист", "values": {"probe_cap": 22, "zealot_squad": 12, "cannons": 2, "gateways": 3, "supply_low": 4, "attack_frame": 12000}},
+        "turtle": {"title": "Оборонщик", "values": {"probe_cap": 20, "zealot_squad": 14, "cannons": 5, "gateways": 2, "supply_low": 4, "attack_frame": 16000}}
+      }
+    },
+    "arena": {
+      "title": "ArenaBot",
+      "race": "Terran",
+      "file": "bot_params_arena.txt",
+      "params": {
+        "worker_cap": {"label": "рабочие", "min": 10, "max": 28, "step": 1},
+        "attack_squad": {"label": "морпехи в отряд", "min": 3, "max": 16, "step": 1},
+        "attack_frame": {"label": "атака с кадра", "min": 1000, "max": 30000, "step": 1000}
+      },
+      "characters": {
+        "balanced": {"title": "Сбалансированный", "values": {"worker_cap": 20, "attack_squad": 6, "attack_frame": 8000}},
+        "aggressive": {"title": "Агрессор", "values": {"worker_cap": 16, "attack_squad": 4, "attack_frame": 3000}},
+        "economic": {"title": "Экономист", "values": {"worker_cap": 26, "attack_squad": 8, "attack_frame": 12000}},
+        "turtle": {"title": "Оборонщик", "values": {"worker_cap": 24, "attack_squad": 10, "attack_frame": 16000}}
+      }
+    },
+    "rush": {
+      "title": "RushBot",
+      "race": "Terran",
+      "file": "bot_params_rush.txt",
+      "params": {
+        "worker_cap": {"label": "рабочие", "min": 8, "max": 20, "step": 1},
+        "attack_squad": {"label": "морпехи в отряд", "min": 2, "max": 12, "step": 1},
+        "attack_frame": {"label": "атака с кадра", "min": 1000, "max": 30000, "step": 1000}
+      },
+      "characters": {
+        "balanced": {"title": "Сбалансированный", "values": {"worker_cap": 12, "attack_squad": 3, "attack_frame": 8000}},
+        "aggressive": {"title": "Агрессор", "values": {"worker_cap": 10, "attack_squad": 2, "attack_frame": 3000}},
+        "economic": {"title": "Экономист", "values": {"worker_cap": 16, "attack_squad": 6, "attack_frame": 12000}},
+        "turtle": {"title": "Оборонщик", "values": {"worker_cap": 16, "attack_squad": 8, "attack_frame": 16000}}
+      }
+    }
+  }
+}
